@@ -107318,6 +107318,11 @@
                 "type": 1
             },
             {
+                "id": "CR-Franklin",
+                "short_name": "",
+                "type": 2
+            },
+            {
                 "id": "CR-Needham",
                 "short_name": "",
                 "type": 2
@@ -107389,11 +107394,6 @@
             }
         ],
         "routes": [
-            {
-                "id": "CR-Franklin",
-                "short_name": "",
-                "type": 2
-            },
             {
                 "id": "CR-Providence",
                 "short_name": "",
@@ -107409,6 +107409,11 @@
                 "type": 1
             },
             {
+                "id": "CR-Providence",
+                "short_name": "",
+                "type": 2
+            },
+            {
                 "id": "747",
                 "short_name": "CT2",
                 "type": 3
@@ -107482,11 +107487,6 @@
             },
             {
                 "id": "CR-Needham",
-                "short_name": "",
-                "type": 2
-            },
-            {
-                "id": "CR-Providence",
                 "short_name": "",
                 "type": 2
             }
@@ -107617,6 +107617,11 @@
                 "type": 2
             },
             {
+                "id": "CR-Franklin",
+                "short_name": "",
+                "type": 2
+            },
+            {
                 "id": "CR-Needham",
                 "short_name": "",
                 "type": 2
@@ -107648,11 +107653,6 @@
             }
         ],
         "routes": [
-            {
-                "id": "CR-Franklin",
-                "short_name": "",
-                "type": 2
-            },
             {
                 "id": "CR-Providence",
                 "short_name": "",
@@ -107673,6 +107673,11 @@
                 "type": 2
             },
             {
+                "id": "CR-Providence",
+                "short_name": "",
+                "type": 2
+            },
+            {
                 "id": "CR-Foxboro",
                 "short_name": "",
                 "type": 2
@@ -107706,11 +107711,6 @@
             },
             {
                 "id": "CR-Needham",
-                "short_name": "",
-                "type": 2
-            },
-            {
-                "id": "CR-Providence",
                 "short_name": "",
                 "type": 2
             }
