@@ -994,47 +994,6 @@
             }
         ]
     },
-    "1060": {
-        "connecting_routes": [
-            {
-                "id": "Red",
-                "short_name": "",
-                "type": 1
-            },
-            {
-                "id": "1",
-                "short_name": "1",
-                "type": 3
-            },
-            {
-                "id": "47",
-                "short_name": "47",
-                "type": 3
-            },
-            {
-                "id": "70",
-                "short_name": "70",
-                "type": 3
-            },
-            {
-                "id": "83",
-                "short_name": "83",
-                "type": 3
-            },
-            {
-                "id": "91",
-                "short_name": "91",
-                "type": 3
-            }
-        ],
-        "routes": [
-            {
-                "id": "64",
-                "short_name": "64",
-                "type": 3
-            }
-        ]
-    },
     "10603": {
         "routes": [
             {
@@ -1353,20 +1312,6 @@
         ]
     },
     "1074": {
-        "routes": [
-            {
-                "id": "70",
-                "short_name": "70",
-                "type": 3
-            },
-            {
-                "id": "86",
-                "short_name": "86",
-                "type": 3
-            }
-        ]
-    },
-    "1075": {
         "routes": [
             {
                 "id": "70",
@@ -2936,6 +2881,11 @@
                 "type": 3
             },
             {
+                "id": "64",
+                "short_name": "64",
+                "type": 3
+            },
+            {
                 "id": "83",
                 "short_name": "83",
                 "type": 3
@@ -2947,11 +2897,6 @@
             }
         ],
         "routes": [
-            {
-                "id": "64",
-                "short_name": "64",
-                "type": 3
-            },
             {
                 "id": "70",
                 "short_name": "70",
@@ -10310,6 +10255,11 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
+            },
+            {
+                "id": "114",
+                "short_name": "114",
+                "type": 3
             }
         ]
     },
@@ -10378,6 +10328,11 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
+            },
+            {
+                "id": "114",
+                "short_name": "114",
+                "type": 3
             }
         ]
     },
@@ -10405,6 +10360,16 @@
             {
                 "id": "104",
                 "short_name": "104",
+                "type": 3
+            },
+            {
+                "id": "112",
+                "short_name": "112",
+                "type": 3
+            },
+            {
+                "id": "114",
+                "short_name": "114",
                 "type": 3
             }
         ]
@@ -13669,20 +13634,6 @@
             }
         ]
     },
-    "1694": {
-        "routes": [
-            {
-                "id": "350",
-                "short_name": "350",
-                "type": 3
-            },
-            {
-                "id": "354",
-                "short_name": "354",
-                "type": 3
-            }
-        ]
-    },
     "1695": {
         "routes": [
             {
@@ -16619,15 +16570,6 @@
             }
         ]
     },
-    "1839": {
-        "routes": [
-            {
-                "id": "51",
-                "short_name": "51",
-                "type": 3
-            }
-        ]
-    },
     "1840": {
         "routes": [
             {
@@ -19435,11 +19377,6 @@
                 "type": 3
             },
             {
-                "id": "66",
-                "short_name": "66",
-                "type": 3
-            },
-            {
                 "id": "71",
                 "short_name": "71",
                 "type": 3
@@ -19486,6 +19423,11 @@
             }
         ],
         "routes": [
+            {
+                "id": "66",
+                "short_name": "66",
+                "type": 3
+            },
             {
                 "id": "68",
                 "short_name": "68",
@@ -20036,15 +19978,6 @@
             }
         ]
     },
-    "2223": {
-        "routes": [
-            {
-                "id": "68",
-                "short_name": "68",
-                "type": 3
-            }
-        ]
-    },
     "2224": {
         "routes": [
             {
@@ -20183,11 +20116,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -21717,11 +21645,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -22009,6 +21932,23 @@
         ]
     },
     "2378": {
+        "connecting_routes": [
+            {
+                "id": "Green-B",
+                "short_name": "B",
+                "type": 0
+            },
+            {
+                "id": "Green-C",
+                "short_name": "C",
+                "type": 0
+            },
+            {
+                "id": "Green-E",
+                "short_name": "E",
+                "type": 0
+            }
+        ],
         "routes": [
             {
                 "id": "80",
@@ -22424,6 +22364,23 @@
         ]
     },
     "2408": {
+        "connecting_routes": [
+            {
+                "id": "Green-B",
+                "short_name": "B",
+                "type": 0
+            },
+            {
+                "id": "Green-C",
+                "short_name": "C",
+                "type": 0
+            },
+            {
+                "id": "Green-E",
+                "short_name": "E",
+                "type": 0
+            }
+        ],
         "routes": [
             {
                 "id": "80",
@@ -26349,6 +26306,11 @@
                 "type": 3
             },
             {
+                "id": "64",
+                "short_name": "64",
+                "type": 3
+            },
+            {
                 "id": "83",
                 "short_name": "83",
                 "type": 3
@@ -26363,11 +26325,6 @@
             {
                 "id": "47",
                 "short_name": "47",
-                "type": 3
-            },
-            {
-                "id": "64",
-                "short_name": "64",
                 "type": 3
             },
             {
@@ -29200,11 +29157,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -32909,6 +32861,15 @@
             }
         ]
     },
+    "3294": {
+        "routes": [
+            {
+                "id": "216",
+                "short_name": "216",
+                "type": 3
+            }
+        ]
+    },
     "3295": {
         "routes": [
             {
@@ -33449,11 +33410,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -34668,6 +34624,7 @@
             }
         ]
     },
+    "34585": {},
     "346": {
         "routes": [
             {
@@ -34772,6 +34729,15 @@
             {
                 "id": "18",
                 "short_name": "18",
+                "type": 3
+            }
+        ]
+    },
+    "3470": {
+        "routes": [
+            {
+                "id": "217",
+                "short_name": "217",
                 "type": 3
             }
         ]
@@ -35109,20 +35075,6 @@
             }
         ]
     },
-    "3516": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
     "3518": {
         "routes": [
             {
@@ -35243,20 +35195,6 @@
             }
         ]
     },
-    "3523": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
     "35236": {
         "routes": [
             {
@@ -35267,20 +35205,6 @@
         ]
     },
     "3524": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
-    "3525": {
         "routes": [
             {
                 "id": "220",
@@ -35308,35 +35232,7 @@
             }
         ]
     },
-    "3527": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
     "3528": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
-    "3529": {
         "routes": [
             {
                 "id": "220",
@@ -35415,20 +35311,6 @@
             }
         ]
     },
-    "3534": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
     "3535": {
         "routes": [
             {
@@ -35453,15 +35335,6 @@
             {
                 "id": "222",
                 "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
-    "3537": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
                 "type": 3
             }
         ]
@@ -36191,20 +36064,6 @@
             }
         ]
     },
-    "3618": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
     "3619": {
         "routes": [
             {
@@ -36239,20 +36098,6 @@
         ]
     },
     "3620": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
-    "3621": {
         "routes": [
             {
                 "id": "220",
@@ -36364,20 +36209,6 @@
             }
         ]
     },
-    "3631": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
     "3632": {
         "routes": [
             {
@@ -36434,35 +36265,7 @@
             }
         ]
     },
-    "3636": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
     "3638": {
-        "routes": [
-            {
-                "id": "220",
-                "short_name": "220",
-                "type": 3
-            },
-            {
-                "id": "222",
-                "short_name": "222",
-                "type": 3
-            }
-        ]
-    },
-    "3639": {
         "routes": [
             {
                 "id": "220",
@@ -37430,11 +37233,6 @@
                 "id": "CR-Providence",
                 "short_name": "",
                 "type": 2
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ],
         "routes": [
@@ -41526,11 +41324,6 @@
                 "id": "29",
                 "short_name": "29",
                 "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ]
     },
@@ -41631,11 +41424,6 @@
             {
                 "id": "29",
                 "short_name": "29",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -41796,11 +41584,6 @@
             {
                 "id": "29",
                 "short_name": "29",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -42019,11 +41802,6 @@
                 "id": "29",
                 "short_name": "29",
                 "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ]
     },
@@ -42119,11 +41897,6 @@
             {
                 "id": "22",
                 "short_name": "22",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -42244,11 +42017,6 @@
                 "id": "22",
                 "short_name": "22",
                 "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ]
     },
@@ -42341,11 +42109,6 @@
             {
                 "id": "22",
                 "short_name": "22",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -42499,11 +42262,6 @@
                 "id": "22",
                 "short_name": "22",
                 "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ]
     },
@@ -42603,11 +42361,6 @@
             {
                 "id": "22",
                 "short_name": "22",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -42716,11 +42469,6 @@
             {
                 "id": "22",
                 "short_name": "22",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -42855,11 +42603,6 @@
                 "id": "26",
                 "short_name": "26",
                 "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ]
     },
@@ -42928,11 +42671,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -43204,11 +42942,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -50506,18 +50239,6 @@
         ]
     },
     "5045": {
-        "connecting_routes": [
-            {
-                "id": "743",
-                "short_name": "SL3",
-                "type": 3
-            },
-            {
-                "id": "CR-Newburyport",
-                "short_name": "",
-                "type": 2
-            }
-        ],
         "routes": [
             {
                 "id": "112",
@@ -54756,24 +54477,6 @@
             }
         ]
     },
-    "5432": {
-        "routes": [
-            {
-                "id": "106",
-                "short_name": "106",
-                "type": 3
-            }
-        ]
-    },
-    "5433": {
-        "routes": [
-            {
-                "id": "106",
-                "short_name": "106",
-                "type": 3
-            }
-        ]
-    },
     "5434": {
         "routes": [
             {
@@ -55660,20 +55363,6 @@
         ]
     },
     "5501": {
-        "routes": [
-            {
-                "id": "105",
-                "short_name": "105",
-                "type": 3
-            },
-            {
-                "id": "109",
-                "short_name": "109",
-                "type": 3
-            }
-        ]
-    },
-    "55011": {
         "routes": [
             {
                 "id": "105",
@@ -57362,15 +57051,6 @@
             }
         ]
     },
-    "56459": {
-        "routes": [
-            {
-                "id": "30",
-                "short_name": "30",
-                "type": 3
-            }
-        ]
-    },
     "5646": {
         "routes": [
             {
@@ -57391,11 +57071,6 @@
                 "id": "CR-Newburyport",
                 "short_name": "",
                 "type": 2
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ],
         "routes": [
@@ -57878,11 +57553,6 @@
                 "id": "CR-Newburyport",
                 "short_name": "",
                 "type": 2
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ],
         "routes": [
@@ -66422,15 +66092,6 @@
             }
         ]
     },
-    "66460": {
-        "routes": [
-            {
-                "id": "30",
-                "short_name": "30",
-                "type": 3
-            }
-        ]
-    },
     "6647": {
         "routes": [
             {
@@ -69926,11 +69587,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -69968,11 +69624,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -71830,11 +71481,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -71898,11 +71544,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -75374,11 +75015,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -77451,6 +77087,15 @@
             }
         ]
     },
+    "71624": {
+        "routes": [
+            {
+                "id": "716",
+                "short_name": "716",
+                "type": 3
+            }
+        ]
+    },
     "71627": {
         "routes": [
             {
@@ -77993,6 +77638,11 @@
                 "type": 3
             },
             {
+                "id": "64",
+                "short_name": "64",
+                "type": 3
+            },
+            {
                 "id": "83",
                 "short_name": "83",
                 "type": 3
@@ -78007,11 +77657,6 @@
             {
                 "id": "1",
                 "short_name": "1",
-                "type": 3
-            },
-            {
-                "id": "64",
-                "short_name": "64",
                 "type": 3
             },
             {
@@ -78718,11 +78363,6 @@
                 "type": 3
             },
             {
-                "id": "64",
-                "short_name": "64",
-                "type": 3
-            },
-            {
                 "id": "70",
                 "short_name": "70",
                 "type": 3
@@ -78731,11 +78371,6 @@
     },
     "730": {
         "routes": [
-            {
-                "id": "64",
-                "short_name": "64",
-                "type": 3
-            },
             {
                 "id": "70",
                 "short_name": "70",
@@ -80724,11 +80359,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ],
         "routes": [
@@ -80749,11 +80379,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ],
@@ -82541,35 +82166,7 @@
             }
         ]
     },
-    "7626": {
-        "routes": [
-            {
-                "id": "553",
-                "short_name": "553",
-                "type": 3
-            },
-            {
-                "id": "554",
-                "short_name": "554",
-                "type": 3
-            }
-        ]
-    },
     "7627": {
-        "routes": [
-            {
-                "id": "553",
-                "short_name": "553",
-                "type": 3
-            },
-            {
-                "id": "554",
-                "short_name": "554",
-                "type": 3
-            }
-        ]
-    },
-    "7629": {
         "routes": [
             {
                 "id": "553",
@@ -82943,20 +82540,6 @@
             }
         ]
     },
-    "7646": {
-        "routes": [
-            {
-                "id": "553",
-                "short_name": "553",
-                "type": 3
-            },
-            {
-                "id": "554",
-                "short_name": "554",
-                "type": 3
-            }
-        ]
-    },
     "7647": {
         "routes": [
             {
@@ -82981,20 +82564,6 @@
             {
                 "id": "33",
                 "short_name": "33",
-                "type": 3
-            }
-        ]
-    },
-    "7648": {
-        "routes": [
-            {
-                "id": "553",
-                "short_name": "553",
-                "type": 3
-            },
-            {
-                "id": "554",
-                "short_name": "554",
                 "type": 3
             }
         ]
@@ -87570,20 +87139,6 @@
             }
         ]
     },
-    "8236": {
-        "routes": [
-            {
-                "id": "350",
-                "short_name": "350",
-                "type": 3
-            },
-            {
-                "id": "354",
-                "short_name": "354",
-                "type": 3
-            }
-        ]
-    },
     "8237": {
         "routes": [
             {
@@ -88121,15 +87676,6 @@
             }
         ]
     },
-    "8291": {
-        "routes": [
-            {
-                "id": "70",
-                "short_name": "70",
-                "type": 3
-            }
-        ]
-    },
     "8292": {
         "routes": [
             {
@@ -88140,15 +87686,6 @@
         ]
     },
     "8293": {
-        "routes": [
-            {
-                "id": "70",
-                "short_name": "70",
-                "type": 3
-            }
-        ]
-    },
-    "8294": {
         "routes": [
             {
                 "id": "70",
@@ -89042,15 +88579,6 @@
             }
         ]
     },
-    "8448": {
-        "routes": [
-            {
-                "id": "62",
-                "short_name": "62",
-                "type": 3
-            }
-        ]
-    },
     "8449": {
         "routes": [
             {
@@ -89146,6 +88674,107 @@
             {
                 "id": "62",
                 "short_name": "62",
+                "type": 3
+            }
+        ]
+    },
+    "84611": {
+        "connecting_routes": [
+            {
+                "id": "Red",
+                "short_name": "",
+                "type": 1
+            },
+            {
+                "id": "742",
+                "short_name": "SL2",
+                "type": 3
+            },
+            {
+                "id": "743",
+                "short_name": "SL3",
+                "type": 3
+            },
+            {
+                "id": "751",
+                "short_name": "SL4",
+                "type": 3
+            },
+            {
+                "id": "746",
+                "short_name": "SLW",
+                "type": 3
+            },
+            {
+                "id": "CR-Fairmount",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-NewBedford",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Worcester",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Franklin",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Greenbush",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Kingston",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Needham",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Providence",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Foxboro",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CapeFlyer",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "4",
+                "short_name": "4",
+                "type": 3
+            },
+            {
+                "id": "7",
+                "short_name": "7",
+                "type": 3
+            },
+            {
+                "id": "11",
+                "short_name": "11",
+                "type": 3
+            }
+        ],
+        "routes": [
+            {
+                "id": "741",
+                "short_name": "SL1",
                 "type": 3
             }
         ]
@@ -91683,25 +91312,7 @@
             }
         ]
     },
-    "8820": {
-        "routes": [
-            {
-                "id": "70",
-                "short_name": "70",
-                "type": 3
-            }
-        ]
-    },
     "8821": {
-        "routes": [
-            {
-                "id": "70",
-                "short_name": "70",
-                "type": 3
-            }
-        ]
-    },
-    "8822": {
         "routes": [
             {
                 "id": "70",
@@ -94225,11 +93836,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -97256,11 +96862,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -97753,8 +97354,27 @@
     "9177": {
         "routes": [
             {
+                "id": "134",
+                "short_name": "134",
+                "type": 3
+            }
+        ]
+    },
+    "91771": {
+        "routes": [
+            {
                 "id": "94",
                 "short_name": "94",
+                "type": 3
+            },
+            {
+                "id": "95",
+                "short_name": "95",
+                "type": 3
+            },
+            {
+                "id": "101",
+                "short_name": "101",
                 "type": 3
             },
             {
@@ -101254,11 +100874,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "4",
                 "short_name": "4",
                 "type": 3
@@ -101277,15 +100892,7 @@
             }
         ]
     },
-    "Boat-Blossom": {
-        "routes": [
-            {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            }
-        ]
-    },
+    "Boat-Blossom": {},
     "Boat-Charlestown": {
         "connecting_routes": [
             {
@@ -101316,15 +100923,7 @@
             }
         ]
     },
-    "Boat-George": {
-        "routes": [
-            {
-                "id": "Boat-F1",
-                "short_name": "",
-                "type": 4
-            }
-        ]
-    },
+    "Boat-George": {},
     "Boat-Hingham": {
         "connecting_routes": [
             {
@@ -101423,11 +101022,6 @@
                 "id": "Boat-EastBoston",
                 "short_name": "",
                 "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
             }
         ]
     },
@@ -101445,11 +101039,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -101496,11 +101085,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -102130,11 +101714,6 @@
                 "id": "22",
                 "short_name": "22",
                 "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ]
     },
@@ -102143,11 +101722,6 @@
             {
                 "id": "22",
                 "short_name": "22",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ],
@@ -102179,11 +101753,6 @@
             {
                 "id": "22",
                 "short_name": "22",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ],
@@ -102221,11 +101790,6 @@
                 "id": "22",
                 "short_name": "22",
                 "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ]
     },
@@ -102249,11 +101813,6 @@
             {
                 "id": "22",
                 "short_name": "22",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             }
         ]
@@ -102639,11 +102198,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ]
     },
@@ -102657,11 +102211,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ],
@@ -102683,11 +102232,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ],
@@ -102724,6 +102268,44 @@
             {
                 "id": "114",
                 "short_name": "114",
+                "type": 3
+            }
+        ]
+    },
+    "ER-0042-B0": {
+        "connecting_routes": [
+            {
+                "id": "743",
+                "short_name": "SL3",
+                "type": 3
+            },
+            {
+                "id": "CR-Newburyport",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "112",
+                "short_name": "112",
+                "type": 3
+            }
+        ]
+    },
+    "ER-0042-B1": {
+        "connecting_routes": [
+            {
+                "id": "743",
+                "short_name": "SL3",
+                "type": 3
+            },
+            {
+                "id": "CR-Newburyport",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "112",
+                "short_name": "112",
                 "type": 3
             }
         ]
@@ -106773,30 +106355,6 @@
             }
         ]
     },
-    "NEC-2203-B0": {
-        "connecting_routes": [
-            {
-                "id": "CR-Franklin",
-                "short_name": "",
-                "type": 2
-            },
-            {
-                "id": "CR-Providence",
-                "short_name": "",
-                "type": 2
-            },
-            {
-                "id": "32",
-                "short_name": "32",
-                "type": 3
-            },
-            {
-                "id": "50",
-                "short_name": "50",
-                "type": 3
-            }
-        ]
-    },
     "NEC-2237": {
         "connecting_routes": [
             {
@@ -107318,11 +106876,6 @@
                 "type": 1
             },
             {
-                "id": "CR-Franklin",
-                "short_name": "",
-                "type": 2
-            },
-            {
                 "id": "CR-Needham",
                 "short_name": "",
                 "type": 2
@@ -107394,6 +106947,11 @@
             }
         ],
         "routes": [
+            {
+                "id": "CR-Franklin",
+                "short_name": "",
+                "type": 2
+            },
             {
                 "id": "CR-Providence",
                 "short_name": "",
@@ -107409,11 +106967,6 @@
                 "type": 1
             },
             {
-                "id": "CR-Providence",
-                "short_name": "",
-                "type": 2
-            },
-            {
                 "id": "747",
                 "short_name": "CT2",
                 "type": 3
@@ -107487,6 +107040,11 @@
             },
             {
                 "id": "CR-Needham",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Providence",
                 "short_name": "",
                 "type": 2
             }
@@ -107617,11 +107175,6 @@
                 "type": 2
             },
             {
-                "id": "CR-Franklin",
-                "short_name": "",
-                "type": 2
-            },
-            {
                 "id": "CR-Needham",
                 "short_name": "",
                 "type": 2
@@ -107653,6 +107206,11 @@
             }
         ],
         "routes": [
+            {
+                "id": "CR-Franklin",
+                "short_name": "",
+                "type": 2
+            },
             {
                 "id": "CR-Providence",
                 "short_name": "",
@@ -107673,11 +107231,6 @@
                 "type": 2
             },
             {
-                "id": "CR-Providence",
-                "short_name": "",
-                "type": 2
-            },
-            {
                 "id": "CR-Foxboro",
                 "short_name": "",
                 "type": 2
@@ -107711,6 +107264,11 @@
             },
             {
                 "id": "CR-Needham",
+                "short_name": "",
+                "type": 2
+            },
+            {
+                "id": "CR-Providence",
                 "short_name": "",
                 "type": 2
             }
@@ -109333,54 +108891,6 @@
             }
         ]
     },
-    "NHRML-0055-B0": {
-        "connecting_routes": [
-            {
-                "id": "CR-Lowell",
-                "short_name": "",
-                "type": 2
-            },
-            {
-                "id": "94",
-                "short_name": "94",
-                "type": 3
-            },
-            {
-                "id": "95",
-                "short_name": "95",
-                "type": 3
-            },
-            {
-                "id": "101",
-                "short_name": "101",
-                "type": 3
-            }
-        ]
-    },
-    "NHRML-0055-B1": {
-        "connecting_routes": [
-            {
-                "id": "CR-Lowell",
-                "short_name": "",
-                "type": 2
-            },
-            {
-                "id": "94",
-                "short_name": "94",
-                "type": 3
-            },
-            {
-                "id": "95",
-                "short_name": "95",
-                "type": 3
-            },
-            {
-                "id": "101",
-                "short_name": "101",
-                "type": 3
-            }
-        ]
-    },
     "NHRML-0073": {
         "connecting_routes": [
             {
@@ -109437,6 +108947,15 @@
     },
     "NHRML-0078-02": {
         "routes": [
+            {
+                "id": "CR-Lowell",
+                "short_name": "",
+                "type": 2
+            }
+        ]
+    },
+    "NHRML-0078-B": {
+        "connecting_routes": [
             {
                 "id": "CR-Lowell",
                 "short_name": "",
@@ -110302,15 +109821,6 @@
             }
         ]
     },
-    "WML-0252-B1": {
-        "connecting_routes": [
-            {
-                "id": "CR-Worcester",
-                "short_name": "",
-                "type": 2
-            }
-        ]
-    },
     "WML-0274": {
         "connecting_routes": [
             {
@@ -110331,24 +109841,6 @@
     },
     "WML-0274-02": {
         "routes": [
-            {
-                "id": "CR-Worcester",
-                "short_name": "",
-                "type": 2
-            }
-        ]
-    },
-    "WML-0274-B0": {
-        "connecting_routes": [
-            {
-                "id": "CR-Worcester",
-                "short_name": "",
-                "type": 2
-            }
-        ]
-    },
-    "WML-0274-B1": {
-        "connecting_routes": [
             {
                 "id": "CR-Worcester",
                 "short_name": "",
@@ -110383,15 +109875,6 @@
             }
         ]
     },
-    "WML-0340-B": {
-        "connecting_routes": [
-            {
-                "id": "CR-Worcester",
-                "short_name": "",
-                "type": 2
-            }
-        ]
-    },
     "WML-0364": {
         "connecting_routes": [
             {
@@ -110412,24 +109895,6 @@
     },
     "WML-0364-02": {
         "routes": [
-            {
-                "id": "CR-Worcester",
-                "short_name": "",
-                "type": 2
-            }
-        ]
-    },
-    "WML-0364-B": {
-        "connecting_routes": [
-            {
-                "id": "CR-Worcester",
-                "short_name": "",
-                "type": 2
-            }
-        ]
-    },
-    "WML-0442-B": {
-        "connecting_routes": [
             {
                 "id": "CR-Worcester",
                 "short_name": "",
@@ -111752,11 +111217,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -111792,11 +111252,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -111840,11 +111295,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -111880,11 +111330,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -112189,11 +111634,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -112255,11 +111695,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -112327,11 +111762,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -112396,11 +111826,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -112462,11 +111887,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -113759,11 +113179,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ]
     },
@@ -113782,11 +113197,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ]
@@ -113807,11 +113217,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ]
     },
@@ -113830,11 +113235,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ]
@@ -113855,11 +113255,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ]
     },
@@ -113878,11 +113273,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ]
@@ -132464,11 +131854,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -132504,11 +131889,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -132552,11 +131932,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -132592,11 +131967,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -132640,11 +132010,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -132680,11 +132045,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -132728,11 +132088,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -132768,11 +132123,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -133602,11 +132952,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -133642,11 +132987,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -133690,11 +133030,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -133730,11 +133065,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -135949,11 +135279,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -136015,11 +135340,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -136087,11 +135407,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -136153,11 +135468,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -149611,11 +148921,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -149651,11 +148956,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -149699,11 +148999,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -149743,11 +149038,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -149783,11 +149073,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -150469,11 +149754,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -150509,11 +149789,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -150557,11 +149832,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -150601,11 +149871,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -150641,11 +149906,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -152815,11 +152075,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -152881,11 +152136,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -152953,11 +152203,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -153019,11 +152264,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -153091,11 +152331,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -153157,11 +152392,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -157359,11 +156589,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -157399,11 +156624,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -157447,11 +156667,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -157487,11 +156702,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -157535,11 +156745,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -157575,11 +156780,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -157623,11 +156823,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -157663,11 +156858,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -157711,11 +156901,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -157751,11 +156936,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -157799,11 +156979,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -157839,11 +157014,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -157887,11 +157057,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -157927,11 +157092,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -157975,11 +157135,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -158015,11 +157170,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -158063,11 +157213,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -158107,11 +157252,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -158147,11 +157287,6 @@
             },
             {
                 "id": "Boat-EastBoston",
-                "short_name": "",
-                "type": 4
-            },
-            {
-                "id": "Boat-Lynn",
                 "short_name": "",
                 "type": 4
             },
@@ -159046,11 +158181,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -159112,11 +158242,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -159184,11 +158309,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -159250,11 +158370,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -159322,11 +158437,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -159388,11 +158498,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -159460,11 +158565,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -159526,11 +158626,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -159598,11 +158693,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -159664,11 +158754,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -159736,11 +158821,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -159802,11 +158882,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -159874,11 +158949,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -159940,11 +159010,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -160012,11 +159077,6 @@
                 "type": 3
             },
             {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
-            },
-            {
                 "id": "215",
                 "short_name": "215",
                 "type": 3
@@ -160078,11 +159138,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -163484,11 +162539,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ]
     },
@@ -163507,11 +162557,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ]
@@ -163532,11 +162577,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ]
     },
@@ -163555,11 +162595,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ]
@@ -163580,11 +162615,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ]
     },
@@ -163603,11 +162633,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ]
@@ -163628,11 +162653,6 @@
                 "id": "112",
                 "short_name": "112",
                 "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
-                "type": 3
             }
         ]
     },
@@ -163651,11 +162671,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ]
@@ -207311,11 +206326,6 @@
                 "id": "22",
                 "short_name": "22",
                 "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
-                "type": 3
             }
         ],
         "routes": [
@@ -209090,11 +208100,6 @@
                 "type": 4
             },
             {
-                "id": "Boat-Lynn",
-                "short_name": "",
-                "type": 4
-            },
-            {
                 "id": "Boat-F6",
                 "short_name": "",
                 "type": 4
@@ -209224,11 +208229,6 @@
             {
                 "id": "26",
                 "short_name": "26",
-                "type": 3
-            },
-            {
-                "id": "45",
-                "short_name": "45",
                 "type": 3
             },
             {
@@ -209788,11 +208788,6 @@
             {
                 "id": "112",
                 "short_name": "112",
-                "type": 3
-            },
-            {
-                "id": "114",
-                "short_name": "114",
                 "type": 3
             }
         ],
